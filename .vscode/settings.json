@@ -1,0 +1,33 @@
+{
+  "eslint.useFlatConfig": true,
+  "files.readonlyInclude": {
+    "**/routeTree.gen.ts": true
+  },
+  "files.watcherExclude": {
+    "**/routeTree.gen.ts": true
+  },
+  "search.exclude": {
+    "**/routeTree.gen.ts": true
+  },
+  "typescript.preferences.importModuleSpecifier": "non-relative",
+  "workbench.editorAssociations": {
+    "*.svg": "default"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "always"
+  },
+  "tailwindCSS.classAttributes": [
+    "className",
+    "class",
+    "cx",
+    "wrapperClassName",
+    "itemClassName",
+    "fallbackClassName",
+    "avatarClassName",
+    "badgeClassName"
+  ],
+  "[typescript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  }
+}
